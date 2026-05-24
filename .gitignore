@@ -3,3 +3,8 @@ dist
 docs/main.js
 esm
 node_modules
+
+# Build artifacts
+.pnpm-store
+dist
+target
